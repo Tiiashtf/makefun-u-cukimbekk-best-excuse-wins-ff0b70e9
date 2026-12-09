@@ -1,8 +1,11 @@
 # Best Excuse Wins
 
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Tiiashtf/makefun-u-cukimbekk-best-excuse-wins-ff0b70e9/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Tiiashtf/makefun-u-cukimbekk-best-excuse-wins-ff0b70e9/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Python 3](https://img.shields.io/badge/python-3-blue)
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-purple)
 
 Entry for the make.fun bounty **Best Excuse Wins**
 (`u-cukimbekk-best-excuse-wins-ff0b70e9`): a program that writes one
